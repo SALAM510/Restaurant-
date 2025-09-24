@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden; 
+}
+
+/* .images:hover{
+  transform: translate(20px);
+  box-shadow: 1px 1px 1px blue;
+} */
+
+#logo span{
+  color: white;
+  font-size: 25px;
+  bottom: 1px;
+}
+
+#logo a:hover{
+  color: black;
+}
+
+.fa-solid{
+    position: relative;
+    left: 15px;
+    top: 20px;
+    font-size: 20px;
+    color: white;
+}
+
+#body {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../images/mathew-schwartz-GjzJFMnJZYg-unsplash.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 100% 50%;
+}
+
+#logo{
+  backdrop-filter: blur(5px);
+}
+
+#logo a{
+  text-decoration: none;
+  font-size: 25px;
+  color: white;
+}
+
+#logo ul{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  position: relative;
+  bottom: 20px;
+  left: 940px;
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.top-left{
+  position: relative;
+  left: 10px;
+  top: 20px;
+}
+
+#menu {
+  margin-top: 100px;
+  font-size: 30px;
+  position: relative;
+  left: 430px;
+  color: white;
+}
+
+.Menu i{
+  cursor: pointer;
+}
+
+.food img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50px;
+}
+
+.food h3{
+  color: white;
+}
+
+.food {
+  width: 350px;
+  height: 250px;
+  margin-left: 50px;
+}
+
+.package {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  position: relative;
+  left: 90px;
+}
+
+.package{
+  background: blur(20px);
+}
+
+#btn{
+  font-size: 20px;
+  border-radius: 10px;
+}
+
+#btn:hover{
+  background-color: rgba(255, 249, 249, 0.05);
+  color: white;
+  outline: none;
+}
+
+@media screen and(max-width:768px){
+  #bg-img{
+    height: 1000px;
+  }
+
+  #logo ul{
+    display: none;
+  }
+
+  #bg-img{
+    height: 100%;
+  }
+}
